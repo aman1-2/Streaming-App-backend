@@ -1,0 +1,9 @@
+node_modules
+dist
+uploads
+output
+.env
+.gitignore
+README.md
+Dockerfile
+.dockerignore
